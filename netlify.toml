@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/*"
+  to = "https://shaunvine.com/findings/"
+  status = 301
+  force = true
